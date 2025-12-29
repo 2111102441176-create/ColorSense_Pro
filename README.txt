@@ -48,7 +48,7 @@ ColorSense_Pro/
 ## Cara Instalasi
 1. **Clone repository dari GitHub**
    ```bash
-   git clone https://github.com/username/ColorSense_Pro.git
+   git clone https://github.com/2111102441176-create/ColorSense_Pro.git
    ```
 
 2. **Masuk ke direktori proyek**
