@@ -1,4 +1,4 @@
-#ColorSense Pro - Project Akhir (Enhanced)
+## ColorSense Pro - Project Akhir (Enhanced)
 ========================================
 
 ---
@@ -12,7 +12,7 @@ Proyek ini dibuat sebagai bagian dari **tugas/project mata kuliah Pengenalan Pol
 
 ---
 
-#Tujuan Aplikasi
+## Tujuan Aplikasi
 * Mengidentifikasi warna dominan pada sebuah gambar
 * Menerapkan konsep dasar pengenalan pola berbasis warna
 * Melatih pemahaman pengolahan citra digital menggunakan Python
@@ -20,7 +20,7 @@ Proyek ini dibuat sebagai bagian dari **tugas/project mata kuliah Pengenalan Pol
 
 ---
 
-#Teknologi yang Digunakan
+## Teknologi yang Digunakan
 * **Python 3.x**
 * **OpenCV**
 * **NumPy**
@@ -28,7 +28,7 @@ Proyek ini dibuat sebagai bagian dari **tugas/project mata kuliah Pengenalan Pol
 
 ---
 
-#Struktur Folder
+## Struktur Folder
 ```
 ColorSense_Pro/
 │
@@ -45,7 +45,7 @@ ColorSense_Pro/
 
 ---
 
-#Cara Instalasi
+## Cara Instalasi
 1. **Clone repository dari GitHub**
    ```bash
    git clone https://github.com/username/ColorSense_Pro.git
@@ -63,7 +63,7 @@ ColorSense_Pro/
 
 ---
 
-#Cara Menjalankan Aplikasi
+## Cara Menjalankan Aplikasi
 
 1. Pastikan gambar uji sudah tersedia di folder `dataset`
 2. Jalankan program utama:
@@ -75,14 +75,14 @@ ColorSense_Pro/
 
 ---
 
-#Contoh Output
+## Contoh Output
 * Warna dominan pada citra
 * Kategori warna hasil klasifikasi
 * Visualisasi citra (jika menggunakan matplotlib)
 
 ---
 
-#Catatan
+## Catatan
 * Aplikasi ini masih bersifat sederhana dan dapat dikembangkan lebih lanjut
 * Cocok untuk pembelajaran dasar pengenalan pola dan pengolahan citra
 * Dapat dikembangkan dengan metode clustering atau machine learning
